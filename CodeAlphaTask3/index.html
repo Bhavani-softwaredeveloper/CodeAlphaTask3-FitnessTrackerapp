@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Tracker App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏃 Fitness Tracker</h1>
+
+    <!-- Form to log fitness data -->
+    <form id="fitness-form">
+      <input type="number" id="steps" placeholder="Steps walked" required>
+      <input type="number" id="workout" placeholder="Workout time (min)" required>
+      <input type="number" id="calories" placeholder="Calories burned" required>
+      <button type="submit">➕ Add Entry</button>
+    </form>
+
+    <!-- Dashboard -->
+    <h2>📊 Dashboard</h2>
+    <div class="progress">
+      <label>Steps:</label>
+      <div class="bar"><div id="steps-bar"></div></div>
+      <p id="steps-value">0</p>
+    </div>
+
+    <div class="progress">
+      <label>Workout (min):</label>
+      <div class="bar"><div id="workout-bar"></div></div>
+      <p id="workout-value">0</p>
+    </div>
+
+    <div class="progress">
+      <label>Calories:</label>
+      <div class="bar"><div id="calories-bar"></div></div>
+      <p id="calories-value">0</p>
+    </div>
+
+    <!-- History -->
+    <h2>📅 Activity Log</h2>
+    <ul id="log-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
